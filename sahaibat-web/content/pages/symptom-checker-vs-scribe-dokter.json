@@ -1,0 +1,271 @@
+{
+  "slug": "symptom-checker-vs-scribe-dokter",
+  "section": "panduan",
+  "status": "published",
+  "cluster": "clinical-intelligence",
+  "keywords": [
+    "symptom checker klinik",
+    "scribe dokter",
+    "pencatatan konsultasi SOAP",
+    "triase digital",
+    "RME EMR"
+  ],
+  "title": "Symptom checker vs scribe dokter: mana untuk klinik?",
+  "description": "Bedakan symptom checker (triase mandiri) dan scribe dokter (perekaman konsultasi). Lihat risiko regulasi, privasi, dan skenario pemakaian di klinik.",
+  "kicker": "Clinical Intelligence untuk praktik klinik",
+  "h1": "Symptom checker vs scribe dokter: panduan untuk klinik",
+  "intro": "Mencari alat bantu untuk menjaring keluhan pasien atau mempercepat dokumentasi? Halaman ini menjelaskan perbedaan mendasar antara symptom checker (alat triase mandiri pasien) dan scribe dokter (perekam konsultasi yang menghasilkan draf SOAP), implikasi regulasi/privasi di Indonesia, serta kapan masing‑masing cocok digunakan di klinik. Kami juga mencontohkan langkah implementasi 30 hari. Untuk dokumentasi klinis, DOK Intelligence membantu membuat draf SOAP dari konsultasi yang direkam dan selalu ditinjau petugas kesehatan; tidak membuat keputusan klinis otomatis.",
+  "author": "Tim SahAIbat",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "sections": [
+    {
+      "id": "beda-inti",
+      "h": "Perbedaan inti: symptom checker vs scribe dokter",
+      "body": [
+        {
+          "p": "Ringkasnya: symptom checker dipakai pasien sebelum bertemu tenaga medis untuk memetakan keluhan dan tingkat urgensi; scribe dokter dipakai tenaga medis saat/sesudah konsultasi untuk menyiapkan dokumentasi SOAP yang rapi."
+        },
+        {
+          "table": {
+            "head": [
+              "Aspek",
+              "Symptom checker",
+              "Scribe dokter (perekam konsultasi)"
+            ],
+            "rows": [
+              [
+                "Tujuan",
+                "Triase/penapisan awal dan edukasi; menata keluhan agar kunjungan lebih terarah.",
+                "Mendokumentasikan konsultasi menjadi draf SOAP yang siap disunting dan ditandatangani."
+              ],
+              [
+                "Pengguna utama",
+                "Pasien/keluarga sebelum bertemu tenaga medis.",
+                "Dokter/bidan/perawat selama atau setelah konsultasi."
+              ],
+              [
+                "Keluaran",
+                "Daftar gejala, kemungkinan kategori urgensi, saran langkah berikut (misal: kunjungi klinik/UGD sesuai SOP).",
+                "Draf SOAP, ringkasan kunjungan, dan bahan untuk tindak lanjut (misal: resep, rujukan) sesuai kewenangan tenaga medis."
+              ],
+              [
+                "Posisi di alur layanan",
+                "Pra‑kunjungan/penjadwalan online.",
+                "Saat dan pascakonsultasi."
+              ],
+              [
+                "Risiko umum",
+                "Disalahartikan sebagai diagnosis atau rekomendasi terapi; bias bahasa; privasi data.",
+                "Kerahasiaan rekaman/transkrip; tata kelola akses dan retensi data."
+              ],
+              [
+                "Implikasi regulasi",
+                "Harus ditegaskan bukan pengganti penilaian tenaga medis dan mengikuti UU 17/2023 serta UU PDP.",
+                "Bagian dari proses RME (EMR) sehingga tunduk pada Permenkes 24/2022 dan UU PDP."
+              ]
+            ]
+          }
+        },
+        {
+          "note": "UU 17/2023 mewajibkan praktik sesuai kewenangan/kompetensi; Permenkes 24/2022 menekankan kerahasiaan, kontrol akses, dan SOP RME; UU 27/2022 mengklasifikasikan data kesehatan sebagai data pribadi spesifik."
+        }
+      ]
+    },
+    {
+      "id": "regulasi-privasi",
+      "h": "Implikasi regulasi dan privasi di Indonesia (per 30 Nov 2026)",
+      "body": [
+        {
+          "p": "Poin hukum yang perlu diketahui sebelum memilih alat:"
+        },
+        {
+          "ul": [
+            "Kewenangan praktik: tenaga medis/tenaga kesehatan wajib berpraktik sesuai kewenangan yang berbasis kompetensi; standar profesi, standar pelayanan, dan SOP wajib dipatuhi. (UU 17/2023).",
+            "Rekam medis elektronik: penyelenggaraan RME wajib menjaga kerahasiaan, integritas, ketersediaan, dan pengendalian hak akses sebagai bagian dari SOP faskes. (Permenkes 24/2022).",
+            "Perlindungan data: data dan informasi kesehatan masuk kategori data pribadi spesifik dengan kewajiban pelindungan lebih ketat. (UU 27/2022).",
+            "Pertukaran data nasional: integrasi ke SATUSEHAT menggunakan standar HL7 FHIR R4 sesuai panduan resmi platform SATUSEHAT."
+          ]
+        },
+        {
+          "p": "Yang merupakan kewajiban hukum:"
+        },
+        {
+          "ol": [
+            "Tetapkan dan jalankan SOP RME termasuk pemberian/peninjauan hak akses dan audit internal yang relevan.",
+            "Pastikan pemrosesan data pribadi kesehatan memiliki dasar yang sah menurut peraturan perundang‑undangan dan memenuhi hak subjek data (pemberitahuan, akses, perbaikan, dsb.).",
+            "Pastikan tenaga medis hanya menggunakan keluaran digital sebagai bahan bantu; keputusan klinis tetap oleh tenaga medis sesuai kewenangannya."
+          ]
+        },
+        {
+          "p": "Praktik baik yang kami sarankan:"
+        },
+        {
+          "ul": [
+            "Di symptom checker, tampilkan penafian yang jelas bahwa ini bukan diagnosis/terapi dan berikan jalur cepat untuk gejala gawat darurat.",
+            "Terapkan penapisan bias bahasa/kesehatan; uji dengan populasi pasien Anda dan pantau metrik keselamatan (misal: under‑triage).",
+            "Di scribe dokter, tetapkan kebijakan retensi rekaman/transkrip, penandatanganan elektronik oleh petugas, dan pelatihan staf.",
+            "Selaraskan template SOAP dengan protokol klinik dan konsensus nasional yang berlaku."
+          ]
+        },
+        {
+          "note": "Pedoman WHO menegaskan intervensi digital adalah pelengkap sistem kesehatan dan tidak menggantikan pertimbangan klinis manusia. Peraturan dapat berubah; selalu rujuk dokumen resmi terbaru sebelum mengambil keputusan operasional."
+        }
+      ]
+    },
+    {
+      "id": "kapan-symptom-checker",
+      "h": "Kapan memilih symptom checker (triase mandiri)",
+      "body": [
+        {
+          "p": "Pertimbangkan symptom checker bila tujuan Anda adalah meningkatkan akses dan kesiapan kunjungan, bukan menggantikan penilaian klinis."
+        },
+        {
+          "ul": [
+            "Pra‑kunjungan: formulir keluhan digital untuk menyusun antrian dan mengarahkan pasien ke layanan yang tepat sesuai SOP klinik.",
+            "Manajemen jam sibuk: memilah keluhan ringan vs perlu pemeriksaan segera, dengan eskalasi ke perawat/dokter saat ada tanda bahaya.",
+            "Edukasi terarah: memberikan informasi yang tervalidasi kepada pasien sebelum konsultasi."
+          ]
+        },
+        {
+          "p": "Batasan dan kontrol keselamatan:"
+        },
+        {
+          "ul": [
+            "Hindari menampilkan diagnosis/terapi; gunakan kategori kewaspadaan dan anjuran umum yang mengarahkan ke tenaga medis.",
+            "Tinjau rutin akurasi triase dan kasus salah arah; dokumentasikan perbaikannya.",
+            "Sediakan opsi berbicara dengan petugas klinik dan rute cepat ke gawat darurat sesuai kebijakan setempat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapan-scribe",
+      "h": "Kapan memilih scribe dokter (perekam konsultasi)",
+      "body": [
+        {
+          "p": "Pilih scribe dokter bila prioritas Anda adalah mutu dokumentasi dan efisiensi konsultasi."
+        },
+        {
+          "ul": [
+            "Volume pasien tinggi atau multi‑lokasi yang membutuhkan dokumentasi konsisten (SOAP, ringkasan, tindak lanjut).",
+            "Kebutuhan integrasi RME (EMR) dengan antrean, farmasi, kasir, dan laporan rutin.",
+            "Penguatan tata kelola dokumentasi: setiap draf ditinjau dan ditandatangani petugas kesehatan; tidak ada keputusan klinis otomatis."
+          ]
+        },
+        {
+          "p": "Contoh solusi: DOK untuk klinik dan praktik mandiri"
+        },
+        {
+          "ul": [
+            "DOK Intelligence menyiapkan draf SOAP dari konsultasi yang direkam, untuk ditinjau tenaga kesehatan.",
+            "Modul DOK mencakup e‑resep dengan cek keamanan obat dan katalog KFA, front office (pendaftaran NIK, antrean, booking), farmasi dan batch stok, kasir dan billing, laporan (LB1, laporan Puskesmas, pembacaan hasil lab/radiologi), serta toolkit spesialisasi dan suite kebidanan (form KIA).",
+            "Terintegrasi dengan SATUSEHAT (HL7 FHIR R4) dan BPJS (P‑Care dan Antrean). Koneksi BPJS diaktifkan per klinik menggunakan kredensial BPJS masing‑masing.",
+            "Tersedia rencana gratis selamanya: 15 konsultasi/bulan dengan DOK Intelligence, tanpa kartu kredit. Paket berbayar mulai Rp60 ribu per bulan mencakup seluruh modul dalam satu paket.",
+            "Go‑live dijamin dalam 24 jam; jika lewat, bulan berbayar pertama gratis. Migrasi dari RME lama gratis.",
+            "Data pribadi dan rekam kesehatan tersimpan di pusat data Jakarta; detail identitas (nama, NIK, tanggal lahir, dsb.) tidak digunakan untuk melatih model.",
+            "SahAIbat terdaftar di Indonesia (NIB 1202260248509) dan sebagai PSE Komdigi; dibangun dan dioperasikan oleh Viantra Health; anggota NVIDIA Inception.",
+            "Sudah punya RME lain? DOK Companion (ekstensi Chrome) menambahkan DOK Intelligence ke RME yang Anda gunakan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "implementasi-30-hari",
+      "h": "Bagaimana memulai di klinik (rencana 30 hari)",
+      "body": [
+        {
+          "ol": [
+            "Minggu 1 – Penetapan tujuan & risiko: pilih use‑case (triase atau dokumentasi), tetapkan indikator keselamatan/mutu, dan bentuk tim kecil (dokter, perawat/bidan, FO, IT).",
+            "Minggu 2 – SOP & privasi: perbarui SOP RME, hak akses, dan formulir pemberitahuan/persetujuan pemrosesan data pribadi; siapkan penafian untuk symptom checker.",
+            "Minggu 3 – Integrasi & uji coba: hubungkan ke antrean dan, bila diperlukan, ke SATUSEHAT/BPJS sesuai kredensial klinik; uji skenario normal dan gawat darurat.",
+            "Minggu 4 – Peluncuran terbatas & evaluasi: mulai di 1–2 poli, pantau metrik (waktu tunggu, kelengkapan SOAP, insiden keselamatan), dan lakukan perbaikan mingguan."
+          ]
+        },
+        {
+          "p": "Jika memilih DOK:"
+        },
+        {
+          "ul": [
+            "Daftar dan mulai dari paket gratis untuk menguji alur dokumentasi. DOK dapat aktif dalam 24 jam.",
+            "Untuk integrasi SATUSEHAT, ikuti SOP teknis HL7 FHIR R4; untuk BPJS, siapkan kredensial fasilitas Anda. Lihat panduan internal kami tentang [integrasi SATUSEHAT](/panduan/integrasi-satusehat).",
+            "Susun template SOAP klinik dan alur tanda tangan petugas; audit sampel draf mingguan selama 1–2 bulan pertama."
+          ]
+        },
+        {
+          "note": "Terkait RME (EMR) dan arsitektur sistem, baca ringkasan kami di [Rekam medis elektronik](/rekam-medis-elektronik) dan kebutuhan operasional klinik di [Software klinik](/software-klinik)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apakah symptom checker boleh memberikan diagnosis atau terapi?",
+      "a": "Tidak. Keputusan klinis adalah kewenangan tenaga medis/tenaga kesehatan dan harus mengikuti standar profesi, standar pelayanan, dan SOP. Gunakan symptom checker hanya sebagai penapisan/edukasi dan arahkan pasien ke konsultasi."
+    },
+    {
+      "q": "Bolehkah hasil symptom checker otomatis membuat rujukan?",
+      "a": "Rujukan sebaiknya diputuskan/ditinjau tenaga medis sesuai kewenangan. Anda dapat memakai aturan SOP untuk menandai kasus merah (misal, sesak berat) agar segera dihubungi petugas klinik."
+    },
+    {
+      "q": "Apakah rekaman audio/transkrip konsultasi boleh disimpan sebagai bagian RME?",
+      "a": "Boleh bila diatur dalam SOP RME faskes dengan pengendalian akses yang memadai, dan perlakuan sebagai data pribadi spesifik. Pastikan retensi/akses mengikuti Permenkes 24/2022 dan UU PDP."
+    },
+    {
+      "q": "Bagaimana dengan persetujuan pasien untuk pemrosesan data?",
+      "a": "Pastikan dasar pemrosesan yang sah menurut UU PDP (misal pemenuhan kewajiban layanan kesehatan atau persetujuan yang jelas saat diperlukan). Beri pemberitahuan yang transparan tentang tujuan, masa simpan, dan hak pasien."
+    },
+    {
+      "q": "Apakah DOK terintegrasi dengan SATUSEHAT dan BPJS?",
+      "a": "Ya. DOK terintegrasi dengan SATUSEHAT (HL7 FHIR R4) serta BPJS P‑Care dan Antrean. Aktivasi koneksi BPJS dilakukan per klinik menggunakan kredensial BPJS milik klinik."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Permenkes No. 24 Tahun 2022 tentang Rekam Medis",
+      "publisher": "JDIH BPK",
+      "url": "https://peraturan.bpk.go.id/Details/245544/permenkes-no-24-tahun-2022"
+    },
+    {
+      "title": "Peraturan Menteri Kesehatan Nomor 24 Tahun 2022 (PDF)",
+      "publisher": "JDIH BPK",
+      "url": "https://peraturan.bpk.go.id/Download/301563/Permenkes%20Nomor%2024%20Tahun%202022.pdf"
+    },
+    {
+      "title": "Undang‑Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (PDF)",
+      "publisher": "JDIH BPK",
+      "url": "https://peraturan.bpk.go.id/Download/224884/UU%20Nomor%2027%20Tahun%202022.pdf"
+    },
+    {
+      "title": "Undang‑Undang No. 17 Tahun 2023 tentang Kesehatan (PDF) – Pasal 285, 3343",
+      "publisher": "JDIH BPK",
+      "url": "https://peraturan.bpk.go.id/Download/314883/UU%20Nomor%2017%20Tahun%202023.pdf"
+    },
+    {
+      "title": "SATUSEHAT Platform – Interoperabilitas (FHIR R4)",
+      "publisher": "Kementerian Kesehatan RI",
+      "url": "https://satusehat.kemkes.go.id/platform/docs/id/api-catalogue/integrations/"
+    },
+    {
+      "title": "SATUSEHAT Platform – Patient API (FHIR R4)",
+      "publisher": "Kementerian Kesehatan RI",
+      "url": "https://satusehat.kemkes.go.id/platform/docs/id/api-catalogue/onboardings/apis/patient/"
+    },
+    {
+      "title": "WHO Guideline – Recommendations on digital interventions for health system strengthening",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789241550505"
+    }
+  ],
+  "cta": {
+    "h": "Ingin uji coba DOK di klinik Anda?",
+    "p": "Dokumentasi SOAP lebih cepat, integrasi SATUSEHAT & BPJS, dan rencana gratis selamanya (15 konsultasi/bulan). Go‑live dalam 24 jam.",
+    "label": "Coba DOK untuk dokumentasi konsultasi",
+    "href": "https://www.sahaibatdok.com"
+  },
+  "related": [
+    "software-klinik",
+    "rekam-medis-elektronik",
+    "integrasi-satusehat"
+  ]
+}
