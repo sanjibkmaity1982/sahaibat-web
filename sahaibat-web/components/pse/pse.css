@@ -1,0 +1,21 @@
+/* PSE registration verification page. Scoped under .sb .pse; uses the redesign tokens. */
+.sb .pse .pp-head{max-width:860px}
+.sb .pse-card{max-width:860px;margin-top:32px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:22px}
+.sb .pse-status{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-weight:600;color:var(--ink)}
+.sb .pse-pill{display:inline-block;padding:4px 14px;border-radius:999px;font-size:.86rem;font-weight:600}
+.sb .pse-pill.ok{background:color-mix(in srgb,var(--mint) 22%,var(--card));color:var(--care);border:1px solid color-mix(in srgb,var(--care) 35%,transparent)}
+.sb .pse-pill.err{background:color-mix(in srgb,var(--coral) 14%,var(--card));color:var(--coral-t);border:1px solid color-mix(in srgb,var(--coral) 40%,transparent)}
+.sb .pse-fields{margin:0;display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.sb .pse-fields>div{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.sb .pse-fields dt{color:var(--ink-3);font-size:.9rem}
+.sb .pse-fields dd{margin:0;color:var(--ink);font-weight:500;overflow-wrap:anywhere}
+.sb .pse-error{margin:0;color:var(--ink-2)}
+.sb .pse-meta{margin:0;font-size:.8rem;color:var(--ink-3);line-height:1.6}
+.sb .pse-meta span{font-family:var(--mono);font-size:.72rem;overflow-wrap:anywhere}
+.sb .pse-how{max-width:860px;margin-top:36px;display:flex;flex-direction:column;gap:12px;color:var(--ink-2);line-height:1.7}
+.sb .pse-how h2{font-size:clamp(1.2rem,2vw,1.45rem);color:var(--ink);line-height:1.2}
+.sb .pse-how ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+.sb .pse-disclaimer{font-size:.82rem;color:var(--ink-3)}
+@media (max-width:600px){.sb .pse-card{padding:20px}
+.sb .pse-fields>div{grid-template-columns:1fr;gap:2px}
+}
