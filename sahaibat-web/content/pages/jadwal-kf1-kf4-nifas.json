@@ -1,0 +1,195 @@
+{
+  "slug": "jadwal-kf1-kf4-nifas",
+  "section": "panduan",
+  "status": "published",
+  "cluster": "bidan",
+  "keywords": [
+    "jadwal kunjungan nifas",
+    "kf 1 berapa jam",
+    "kf 1 berapa hari",
+    "kf4 adalah",
+    "kf lengkap",
+    "kf1 kf2 kf3 kf4"
+  ],
+  "title": "Jadwal KF1–KF4 Nifas: 6–48 jam sampai 42 hari",
+  "description": "Ringkasan jadwal nifas KF1–KF4 untuk bidan/klinik: 6–48 jam, hari ke-3–7, 8–28, 29–42; plus fokus layanan minimal, tips penjadwalan, pencatatan dan mutu.",
+  "kicker": "Panduan ringkas KIA",
+  "h1": "Jadwal KF1–KF4 nifas: jam dan hari yang wajib diingat",
+  "intro": "Jawaban singkat: jadwal standar kunjungan nifas adalah KF1 pada 6–48 jam, KF2 hari ke-3–7, KF3 hari ke-8–28, dan KF4 hari ke-29–42 setelah melahirkan. Jadwal ini tercantum di Buku KIA dan diatur dalam Permenkes. Di bawah ini ringkasan praktis untuk penjadwalan, isi layanan minimal, serta pencatatan dan mutu.",
+  "author": "Tim SahAIbat",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "sections": [
+    {
+      "id": "jadwal-standar",
+      "h": "Jadwal standar KF1–KF4 (ringkas)",
+      "body": [
+        {
+          "p": "Gunakan jendela waktu berikut saat menyusun janji kunjungan dan kunjungan rumah. Layanan minimal yang perlu dilakukan pada setiap kunjungan meliputi: skrining tanda bahaya, edukasi menyusui, edukasi/layanan KB, dan edukasi gizi ibu menyusui."
+        },
+        {
+          "table": {
+            "head": [
+              "Kunjungan",
+              "Waktu setelah melahirkan",
+              "Fokus layanan minimal",
+              "Catatan operasional"
+            ],
+            "rows": [
+              [
+                "KF1",
+                "6–48 jam",
+                "Skrining tanda bahaya; edukasi menyusui; edukasi/layanan KB; edukasi gizi.",
+                "Baik dilakukan sebelum pulang bila persalinan di fasilitas; jika tidak, lakukan kunjungan rumah dalam jendela 6–48 jam."
+              ],
+              [
+                "KF2",
+                "Hari ke-3–7",
+                "Ulangi skrining tanda bahaya; pantau laktasi; lanjutkan konseling KB; edukasi gizi.",
+                "Selaraskan dengan KN2 bayi (3–7 hari) agar efisien bagi keluarga."
+              ],
+              [
+                "KF3",
+                "Hari ke-8–28",
+                "Skrining tanda bahaya berulang; evaluasi pemulihan ibu; konseling KB lanjutan; gizi.",
+                "Dapat disatukan dengan KN3 bayi (8–28 hari) bila memungkinkan."
+              ],
+              [
+                "KF4",
+                "Hari ke-29–42",
+                "Skrining akhir tanda bahaya; evaluasi pemulihan nifas; tindak lanjut/inisiasi KB; gizi.",
+                "Pastikan seluruh temuan dan konseling terdokumentasi; rujuk bila ada keluhan sisa."
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Rujukan standar waktu KF mengacu pada Buku KIA (edisi revisi 2020) dan definisi indikator program KIA di Permenkes No. 21/2021. Daftar layanan minimal dirangkum dari Rencana Strategis Kemenkes 2025–2029. Lihat sumber resmi di bagian bawah halaman."
+        }
+      ]
+    },
+    {
+      "id": "penjadwalan-praktis",
+      "h": "Cara menyusun jadwal & pengingat di fasilitas/PMB",
+      "body": [
+        {
+          "ol": [
+            "Buat janji KF1 saat ibu masih di ruang nifas (target 6–48 jam). Jika pasien sudah pulang cepat, jadwalkan kunjungan rumah dalam jendela yang sama.",
+            "Sinkronkan jadwal KF dengan jadwal KN bayi (6–48 jam; 3–7 hari; 8–28 hari) agar pemeriksaan ibu–bayi dapat dilakukan sekaligus.",
+            "Sediakan slot khusus kunjungan rumah untuk wilayah sulit akses agar jendela waktu tidak terlewat.",
+            "Gunakan daftar panggilan/pesan pengingat H-1 dan hari-H. Dokumentasikan alasan bila kunjungan terlewat untuk perbaikan mutu.",
+            "Siapkan alur rujukan cepat bila ditemukan tanda bahaya pada salah satu kunjungan."
+          ]
+        },
+        {
+          "note": "Jadwal KN bersumber dari Permenkes No. 21/2021. Penyelarasan KF–KN adalah praktik baik untuk efisiensi, bukan kewajiban tersendiri."
+        }
+      ]
+    },
+    {
+      "id": "pencatatan-pelaporan",
+      "h": "Pencatatan, pelaporan, dan mutu (apa yang wajib)",
+      "body": [
+        {
+          "ul": [
+            "Catat hasil setiap KF di Buku KIA ibu dan di rekam medis (RME/EMR) fasilitas.",
+            "Laporkan cakupan sesuai definisi indikator: ‘KF1’ untuk 6–48 jam; ‘KF lengkap’ bila ibu menerima ≥4 kunjungan pada jendela 6 jam–42 hari (6–48 jam; 3–7; 8–28; 29–42).",
+            "Pantau dua angka mutu minimal tiap bulan: persentase KF1 yang terpenuhi dan persentase ‘KF lengkap’. Analisis penyebab kunjungan terlewat dan tindak lanjut rujukan/KB.",
+            "Ikuti pembaruan regulasi setempat/pusat. Jika terjadi revisi Buku KIA atau indikator, rujuk JDHI Kemenkes untuk versi terbaru."
+          ]
+        },
+        {
+          "note": "Definisi operasional ‘KF1’ dan ‘KF lengkap’ bersumber dari Permenkes No. 21/2021 dan Renstra Kemenkes 2025–2029. Buku KIA revisi baru dapat menyesuaikan format pencatatan, tetapi jendela waktu KF merujuk regulasi yang sama."
+        }
+      ]
+    },
+    {
+      "id": "tanda-bahaya",
+      "h": "Tanda bahaya nifas yang wajib ditapis setiap kunjungan",
+      "body": [
+        {
+          "ul": [
+            "Perdarahan pascapersalinan atau lokia berbau/berwarna tidak normal.",
+            "Tekanan darah tinggi, pandangan kabur, nyeri kepala berat, atau kejang.",
+            "Demam/dugaan infeksi, nyeri perut hebat, atau keluhan lain yang memburuk.",
+            "Masalah menyusui (payudara bengkak/nyeri, pelekatan buruk) dan risiko gizi ibu."
+          ]
+        },
+        {
+          "note": "Butir tanda bahaya dan fokus edukasi dirangkum dari indikator layanan nifas pada Renstra Kemenkes 2025–2029. Rujuk pedoman klinis profesi bila diperlukan untuk tatalaksana rinci."
+        }
+      ]
+    },
+    {
+      "id": "sahaibat-bidan",
+      "h": "Bagaimana SahAIbat Bidan membantu KF1–KF4",
+      "body": [
+        {
+          "p": "SahAIbat Bidan adalah RME lapangan untuk bidan yang mencakup ANC (10T), perencanaan persalinan (P4K), kunjungan nifas KF1–KF4, keluarga berencana (mengacu WHO MEC) dan imunisasi anak."
+        },
+        {
+          "ul": [
+            "Modul KF1–KF4 siap pakai dengan ringkasan temuan kunjungan, konseling KB, dan riwayat menyusui dalam satu riwayat ibu.",
+            "SahAIbat Intelligence membantu merangkum temuan dan menyiapkan kartu perawatan; setiap draft ditinjau dan ditandatangani tenaga kesehatan, tanpa keputusan klinis otomatis.",
+            "Bekerja penuh offline di lapangan dan sinkron saat ada sinyal; data pribadi dan rekam medis tersimpan di pusat data Jakarta.",
+            "Siap UU PDP (compliance-ready) untuk RME; identitas (nama, NIK, tanggal lahir, dll.) tidak digunakan untuk melatih model.",
+            "Terintegrasi dengan ekosistem SahAIbat One; program Kader dapat membantu pemantauan bayi/anak di Posyandu bila ibu dan bayi sudah pulang ke rumah."
+          ]
+        },
+        {
+          "p": "Pelajari ringkasan fitur di [Aplikasi Bidan](/aplikasi-bidan). Jika klinik Anda memakai RME lain, Anda tetap bisa menggunakan produk lapangan SahAIbat; suite RME penuh yang juga mendukung mode offline segera hadir."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "KF1 itu berapa jam setelah persalinan?",
+      "a": "KF1 dilakukan pada 6–48 jam setelah melahirkan. Ini tertulis di Buku KIA dan dijelaskan lagi dalam definisi indikator Kemenkes."
+    },
+    {
+      "q": "KF4 adalah kapan?",
+      "a": "KF4 dilakukan pada hari ke-29 sampai hari ke-42 setelah melahirkan."
+    },
+    {
+      "q": "Apa syarat agar seorang ibu dihitung ‘KF lengkap’?",
+      "a": "Ibu harus menerima layanan nifas minimal 4 kali sesuai jendela waktu: 6–48 jam (KF1), hari ke-3–7 (KF2), hari ke-8–28 (KF3), dan hari ke-29–42 (KF4). Bila salah satu terlewat di luar jendela, tidak masuk ‘KF lengkap’ untuk pelaporan program."
+    },
+    {
+      "q": "Bolehkah jadwal KF disatukan dengan jadwal pemeriksaan bayi (KN)?",
+      "a": "Boleh dan praktis. Jendela waktunya sama: 6–48 jam, 3–7 hari, dan 8–28 hari. Penyelarasan memudahkan keluarga dan tim layanan."
+    },
+    {
+      "q": "Di mana KF sebaiknya dilakukan—fasilitas atau kunjungan rumah?",
+      "a": "Keduanya bisa. Lakukan di fasilitas bila ibu masih dirawat atau datang kontrol; bila pulang cepat atau akses jauh, jadwalkan kunjungan rumah agar tetap masuk jendela waktu yang ditetapkan."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Buku KIA Revisi 2020 (ringkasan pelaksanaan nifas, KF1–KF4)",
+      "publisher": "Kementerian Kesehatan RI",
+      "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/BUKU_KIA_REVISI_2020_LENGKAP.pdf#page=19"
+    },
+    {
+      "title": "Permenkes No. 21 Tahun 2021 tentang Pelayanan Kesehatan Masa Sebelum Hamil, Hamil, Persalinan, dan Masa Sesudah Melahirkan",
+      "publisher": "Kementerian Kesehatan RI / peraturan.bpk.go.id",
+      "url": "https://peraturan.bpk.go.id/Download/375491/permenkes-no-21-tahun-2021.pdf#page=86"
+    },
+    {
+      "title": "PMK No. 12 Tahun 2025 tentang Rencana Strategis Kementerian Kesehatan 2025–2029 (indikator KF, daftar layanan minimal)",
+      "publisher": "Kementerian Kesehatan RI",
+      "url": "https://bbkkmakassar.kemkes.go.id/assets/files/PMK_No._12_Th_2025_ttg_Rencana_Strategis_Kementerian_Kesehatan_Th_2025-2029-signed.pdf#page=709"
+    }
+  ],
+  "cta": {
+    "h": "Butuh alat kerja KF1–KF4 yang tetap jalan walau offline?",
+    "p": "SahAIbat Bidan membantu menjadwalkan, memeriksa, dan mendokumentasikan KF1–KF4 di lapangan; sinkron saat ada sinyal, data tersimpan di Jakarta, dan setiap draft ditinjau tenaga kesehatan.",
+    "label": "Coba SahAIbat Bidan",
+    "href": "/#bidan"
+  },
+  "related": [
+    "aplikasi-bidan",
+    "aplikasi-posyandu-digital",
+    "rekam-medis-elektronik"
+  ]
+}
