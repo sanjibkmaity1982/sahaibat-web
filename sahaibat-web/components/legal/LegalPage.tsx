@@ -88,7 +88,9 @@ export function SiteHeader({ lang: l, other }: { lang: Lang; other?: string }) {
         </a>
         <span className="sp" />
         {other && <a className="lg" href={other} hrefLang={l === "en" ? "id" : "en"}>{UI.switchTo[l]}</a>}
-        <a className="b1" href={l === "en" ? "/en#dok" : "/#dok"}>{l === "en" ? "Try DOK" : "Coba DOK"}</a>
+        <a className="b1" href="https://www.sahaibatdok.com/#coba" target="_blank" rel="noopener">
+          {l === "en" ? "Try DOK" : "Coba DOK"}
+        </a>
       </div>
     </header>
   );
