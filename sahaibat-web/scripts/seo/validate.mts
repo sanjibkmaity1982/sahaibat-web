@@ -13,8 +13,10 @@ const ROOT = path.join(import.meta.dirname, "..", "..");
 const DIR = path.join(ROOT, "content", "pages");
 const claims = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "claims.json"), "utf8"));
 
-// Routes that exist outside content/pages.
-const STATIC_ROUTES = ["/", "/en", "/impact", "/en/impact", "/privacy", "/en/privacy", "/terms", "/en/terms", "/panduan"];
+// Routes that exist outside content/pages. The PSE pages are noindex (they are
+// sent to people, not crawled), so they are absent from the sitemap on purpose,
+// but a page may still link to them.
+const STATIC_ROUTES = ["/", "/en", "/impact", "/en/impact", "/privacy", "/en/privacy", "/terms", "/en/terms", "/panduan", "/pse-verification", "/en/pse-verification"];
 const OFFICIAL = /(^|\.)go\.id$|(^|\.)kemkes\.go\.id$|(^|\.)bpjs-kesehatan\.go\.id$|(^|\.)who\.int$/;
 const REGULATORY = new Set(["rme", "satusehat", "bpjs", "bidan", "posyandu"]);
 

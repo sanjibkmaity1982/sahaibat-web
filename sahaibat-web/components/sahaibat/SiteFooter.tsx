@@ -70,7 +70,7 @@ export function SiteFooter() {
               {lang === "en" ? "COMPANY" : "PERUSAHAAN"}
             </div>
             {[
-              ["/#network", lang === "en" ? "How it works" : "Cara kerja"],
+              ["/#solutions", lang === "en" ? "How it works" : "Cara kerja"],
               ["/enterprise", lang === "en" ? "Enterprise" : "Enterprise"],
               ["/partner", lang === "en" ? "Partner with us" : "Bermitra"],
               ["/contact", t("legal.contact")],
@@ -88,8 +88,13 @@ export function SiteFooter() {
             <a href="https://www.sahaibatdok.com" target="_blank" rel="noopener noreferrer" style={{ display: "block", color: "#A48BFF", fontWeight: 600, fontSize: 13, textDecoration: "none", marginBottom: 8 }}>
               SahAIbat DoK ↗
             </a>
-            {["Kader", "SahAIbat Bidan", "Kasih", "Konsensus"].map((p) => (
-              <Link key={p} href="/#network" style={{ display: "block", color: "rgba(255,255,255,0.35)", fontSize: 13, textDecoration: "none", marginBottom: 8 }}>
+            {([
+              ["Kader", "/#solutions"],
+              ["SahAIbat Bidan", "/#bidan"],
+              ["Kasih", "/#kasih"],
+              ["Konsensus", "/#konsensus"],
+            ] as const).map(([p, href]) => (
+              <Link key={p} href={href} style={{ display: "block", color: "rgba(255,255,255,0.35)", fontSize: 13, textDecoration: "none", marginBottom: 8 }}>
                 {p}
               </Link>
             ))}
