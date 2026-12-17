@@ -21,10 +21,10 @@
   "description": "Pencatatan ANC 10T, P4K dan nifas KF1–KF4 untuk bidan sesuai acuan Permenkes, plus SahAIbat Bidan yang bekerja offline dan sinkron saat ada sinyal.",
   "kicker": "Untuk praktik mandiri dan jejaring Puskesmas",
   "h1": "Aplikasi Bidan untuk ANC 10T, P4K dan KF1–KF4",
-  "intro": "Halaman ini merangkum langkah cepat digitalisasi layanan kebidanan harian—dari ANC 10T, P4K, penggunaan partograf hingga kunjungan nifas KF1–KF4—beserta acuan regulasi yang perlu diikuti. Minimal 6 kontak ANC sepanjang kehamilan diatur dalam Permenkes 21/2021, dengan distribusi 1× trimester I, 2× trimester II, dan 3× trimester III; minimal dua kali harus kontak dengan dokter, sesuai penjelasan BKPK Kemenkes (SKI 2023). ([jdih.kemkes.go.id](https://jdih.kemkes.go.id/pdfjs/web/viewer.html?file=https%3A%2F%2Fjdih.kemkes.go.id%2Fstorage%2Fdocuments%2Fpdfs%2F2021permenkes021.pdf))",
+  "intro": "Halaman ini merangkum langkah cepat digitalisasi layanan kebidanan harian—dari ANC 10T, P4K, penggunaan partograf hingga kunjungan nifas KF1–KF4—beserta acuan regulasi yang perlu diikuti. Minimal 6 kontak ANC (K6) sepanjang kehamilan dengan distribusi 1× trimester I, 2× trimester II, dan 3× trimester III; minimal dua kali harus kontak dengan dokter. Ketentuan K6 ditegaskan dalam Permenkes 6/2024 (SPM) dan dijelaskan oleh BKPK Kemenkes (SKI 2023). Sejak 20 Februari 2025, Permenkes 21/2021 telah dicabut sepenuhnya oleh Permenkes 2/2025; gunakan sumber resmi pada bagian Sumber untuk ketentuan terkini.",
   "author": "Tim SahAIbat",
   "published": "2026-10-22",
-  "updated": "2026-11-02",
+  "updated": "2026-12-07",
   "sections": [
     {
       "id": "mulai-digital",
@@ -32,15 +32,15 @@
       "body": [
         {
           "ol": [
-            "Petakan layanan yang Anda jalankan: ANC, persalinan (dengan partograf), nifas (KF1–KF4), KB, dan imunisasi anak. Pastikan alur mengacu Buku KIA sebagai media pencatatan dasar. ([kemkes.go.id](https://kemkes.go.id/id/buku-kia-sahabat-tumbuh-kembang-anak))",
-            "Tetapkan standar kunjungan: minimal 6 kontak ANC per kehamilan (1-2-3 per trimester) dan kunjungan masa nifas minimal 4 kali (KF1: 6 jam–2 hari; KF2: 3–7 hari; KF3: 8–28 hari; KF4: 29–42 hari). Dokumentasikan setiap kontak. ([jdih.kemkes.go.id](https://jdih.kemkes.go.id/pdfjs/web/viewer.html?file=https%3A%2F%2Fjdih.kemkes.go.id%2Fstorage%2Fdocuments%2Fpdfs%2F2021permenkes021.pdf))",
-            "Siapkan formulir kerja: ringkasan ANC 10T, rencana P4K, lembar partograf untuk persalinan normal, serta format KF1–KF4. Pastikan komponen 10T tercatat konsisten sesuai pedoman Kemenkes. ([repository.kemkes.go.id](https://repository.kemkes.go.id/book/147))",
-            "Tetapkan prosedur rujukan dan konseling (mis. tanda bahaya, triple eliminasi, gizi, pilihan KB mengacu WHO MEC). Cantumkan nomor kontak rujukan dan sarana transportasi di P4K. ([ayosehat.kemkes.go.id](https://ayosehat.kemkes.go.id/buku-kia-kesehatan-ibu-dan-anak))",
+            "Petakan layanan yang Anda jalankan: ANC, persalinan (dengan partograf), nifas (KF1–KF4), KB, dan imunisasi anak. Pastikan alur mengacu Buku KIA sebagai media pencatatan dasar.",
+            "Tetapkan standar kunjungan: minimal 6 kontak ANC per kehamilan (1–2–3 per trimester) dan kunjungan masa nifas minimal 4 kali (KF1: 6 jam–2 hari; KF2: 3–7 hari; KF3: 8–28 hari; KF4: 29–42 hari). Dokumentasikan setiap kontak sesuai SPM Kesehatan dan definisi operasional SKI 2023.",
+            "Siapkan formulir kerja: ringkasan ANC 10T, rencana P4K, lembar partograf untuk persalinan normal, serta format KF1–KF4. Pastikan komponen 10T tercatat konsisten, termasuk skrining triple eliminasi (HIV, sifilis, hepatitis B) pada semua ibu hamil.",
+            "Tetapkan prosedur rujukan dan konseling (mis. tanda bahaya, triple eliminasi, gizi, pilihan KB mengacu WHO MEC). Cantumkan nomor kontak rujukan dan sarana transportasi di P4K.",
             "Uji alur selama 1–2 minggu pada 5–10 pasien terlebih dulu. Pastikan pencatatan berjalan offline di lapangan dan tersinkron saat ada sinyal sebelum diperluas ke seluruh sasaran."
           ]
         },
         {
-          "note": "Catatan hukum: Ketentuan pelayanan kesehatan masa hamil, persalinan dan masa sesudah melahirkan dalam Permenkes 21/2021 masih berlaku. Ketentuan pelayanan kontrasepsi dan kesehatan seksual di dalamnya dicabut oleh Permenkes 2/2025 tentang Penyelenggaraan Upaya Kesehatan Reproduksi, yang kini menjadi acuan layanan KB. Standar pelayanan minimal (SPM) diatur dalam Permenkes 6/2024; ikuti juga petunjuk teknis dinas kesehatan setempat."
+          "note": "Catatan hukum: Sejak 20 Februari 2025, Permenkes 21/2021 dicabut seluruhnya oleh Permenkes 2/2025. Kewajiban minimal K6 (1–2–3) dan pelayanan nifas dirujuk pada Permenkes 6/2024 (SPM). Layanan KB mengacu Permenkes 2/2025 dan rujukan WHO MEC 2025. Jika ragu, cek dokumen resmi pada bagian Sumber."
         }
       ]
     },
@@ -61,23 +61,23 @@
             "rows": [
               [
                 "ANC",
-                "Kontak minimal 6×/kehamilan (1× trimester I; 2× trimester II; 3× trimester III); komponen **10T**: berat/tinggi badan, tekanan darah, LILA, TFU, presentasi & DJJ, laboratorium (Hb, urin protein/glukosa, triple eliminasi sesuai indikasi), skrining status imunisasi tetanus (TT) dan imunisasi bila perlu, tablet tambah darah, konseling/temu wicara, dan tatalaksana kasus.",
-                "Permenkes 21/2021; SKI 2023; Pedoman ANC Kemenkes; SATUSEHAT ANC (variabel 10T). ([jdih.kemkes.go.id](https://jdih.kemkes.go.id/pdfjs/web/viewer.html?file=https%3A%2F%2Fjdih.kemkes.go.id%2Fstorage%2Fdocuments%2Fpdfs%2F2021permenkes021.pdf))"
+                "Kontak minimal 6×/kehamilan (1× trimester I; 2× trimester II; 3× trimester III); komponen **10T**: berat/tinggi badan, tekanan darah, LILA, TFU, presentasi & DJJ, laboratorium (Hb; urin protein/glukosa; skrining HIV, sifilis, dan hepatitis B untuk semua ibu hamil), skrining status imunisasi tetanus (TT) dan imunisasi bila perlu, tablet tambah darah, konseling/temu wicara, dan tatalaksana kasus.",
+                "Permenkes 6/2024 (SPM), SKI 2023, Buku KIA & Pedoman ANC, SATUSEHAT ANC."
               ],
               [
                 "Persalinan normal",
-                "Penggunaan partograf untuk memantau kemajuan kala I–IV sebagai bagian dari asuhan persalinan normal; ikuti pelatihan/kurikulum resmi. Status kewajiban formulir dapat berbeda sesuai regulasi SPM yang berlaku saat ini.",
-                "Kurikulum APN & EMAS Kemenkes; Permenkes 6/2024 (SPM terkini). ([ditmutunakes.kemkes.go.id](https://ditmutunakes.kemkes.go.id/index.php/detail-kurikulum-pelatihan/pelatihan-klinik-asuhan-persalinan-normal-bagi-dokter-bidan-dan-perawat-di-fasilitas-pelayanan-kesehatan/4d7a557a4e544d774d7a51744d7a677a4f4330304e544d314c5749324d7a51744d7a557a4d444d774d7a4d7a4f444d30))"
+                "Penggunaan partograf untuk memantau kemajuan kala I–IV sebagai bagian dari asuhan persalinan normal; ikuti pelatihan/kurikulum resmi.",
+                "Kurikulum APN Kemenkes; SPM Kesehatan (Permenkes 6/2024)."
               ],
               [
                 "Masa nifas",
-                "KF1: 6 jam–2 hari; KF2: 3–7 hari; KF3: 8–28 hari; KF4: 29–42 hari; isi dan edukasi Buku KIA, deteksi dini komplikasi ibu/BBL.",
-                "BKPK Kemenkes (SKI 2023); Buku KIA. ([badankebijakan.kemkes.go.id](https://www.badankebijakan.kemkes.go.id/daftar-frequently-asked-question-seputar-hasil-utama-ski-2023/hasil-utama-ski-2023/))"
+                "KF1: 6 jam–2 hari; KF2: 3–7 hari; KF3: 8–28 hari; KF4: 29–42 hari; isi dan edukasi Buku KIA; deteksi dini komplikasi ibu/BBL.",
+                "BKPK Kemenkes (SKI 2023); Buku KIA."
               ],
               [
                 "KB & konseling",
-                "Asesmen kelayakan metode mengacu WHO MEC terbaru (edisi ke-6 tahun 2025); dokumentasikan kontraindikasi/kehati-hatian per kategori 1–4.",
-                "WHO MEC 2025; Permenkes 2/2025 tentang Penyelenggaraan Upaya Kesehatan Reproduksi."
+                "Asesmen kelayakan metode mengacu WHO MEC edisi ke-6 (2025); dokumentasikan kontraindikasi/kehati-hatian per kategori 1–4; sesuai ketentuan layanan kesehatan reproduksi nasional.",
+                "WHO MEC 2025; Permenkes 2/2025."
               ]
             ]
           }
@@ -100,7 +100,7 @@
           ]
         },
         {
-          "note": "Untuk RME klinik yang terintegrasi dengan SATUSEHAT dan BPJS (P-Care dan Antrean), lihat [SahAIbat DOK](https://www.sahaibatdok.com)."
+          "note": "Untuk RME klinik yang terintegrasi dengan SATUSEHAT dan BPJS (P-Care dan Antrean), lihat [Software klinik](/software-klinik)."
         }
       ]
     },
@@ -131,11 +131,11 @@
       "body": [
         {
           "ol": [
-            "Hari 1–2: Audit form kerja (ANC 10T, P4K, partograf, KF1–KF4) dan mapping ke Buku KIA. ([kemkes.go.id](https://kemkes.go.id/id/buku-kia-sahabat-tumbuh-kembang-anak))",
-            "Hari 3–5: Susun alur rujukan & edukasi; pastikan kontak minimal ANC dan jadwal KF terdokumentasi. ([jdih.kemkes.go.id](https://jdih.kemkes.go.id/pdfjs/web/viewer.html?file=https%3A%2F%2Fjdih.kemkes.go.id%2Fstorage%2Fdocuments%2Fpdfs%2F2021permenkes021.pdf))",
-            "Hari 6–9: Uji di 10 pasien; verifikasi semua komponen 10T terekam termasuk laboratorium/rujukan. ([repository.kemkes.go.id](https://repository.kemkes.go.id/book/147))",
-            "Hari 10–12: Tindak lanjut hasil uji; perbarui SOP (termasuk penggunaan partograf pada persalinan normal). ([ditmutunakes.kemkes.go.id](https://ditmutunakes.kemkes.go.id/index.php/detail-kurikulum-pelatihan/pelatihan-klinik-asuhan-persalinan-normal-bagi-dokter-bidan-dan-perawat-di-fasilitas-pelayanan-kesehatan/4d7a557a4e544d774d7a51744d7a677a4f4330304e544d314c5749324d7a51744d7a557a4d444d774d7a4d7a4f444d30))",
-            "Hari 13–14: Roll-out ke seluruh sasaran dan siapkan monitoring mutu sesuai SPM Kesehatan terbaru. ([peraturan.bpk.go.id](https://peraturan.bpk.go.id/Details/288060/permenkes-no-6-tahun-2024))"
+            "Hari 1–2: Audit form kerja (ANC 10T, P4K, partograf, KF1–KF4) dan mapping ke Buku KIA.",
+            "Hari 3–5: Susun alur rujukan & edukasi; pastikan kontak minimal ANC dan jadwal KF terdokumentasi.",
+            "Hari 6–9: Uji di 10 pasien; verifikasi semua komponen 10T terekam termasuk laboratorium/rujukan (termasuk triple eliminasi pada semua ibu hamil).",
+            "Hari 10–12: Tindak lanjut hasil uji; perbarui SOP (termasuk penggunaan partograf pada persalinan normal).",
+            "Hari 13–14: Roll-out ke seluruh sasaran dan siapkan monitoring mutu sesuai SPM Kesehatan terbaru."
           ]
         }
       ]
@@ -144,27 +144,27 @@
   "faq": [
     {
       "q": "Apakah partograf wajib dicatat digital?",
-      "a": "Partograf merupakan alat asuhan persalinan normal yang diajarkan dalam kurikulum resmi; banyak fasilitas mewajibkan penggunaannya sebagai bagian mutu klinis. Status kewajiban formulir spesifik mengikuti pengaturan SPM Kesehatan yang saat ini berada pada Permenkes 6/2024 serta kebijakan daerah. Rujuk juknis dinas setempat. ([ditmutunakes.kemkes.go.id](https://ditmutunakes.kemkes.go.id/index.php/detail-kurikulum-pelatihan/pelatihan-klinik-asuhan-persalinan-normal-bagi-dokter-bidan-dan-perawat-di-fasilitas-pelayanan-kesehatan/4d7a557a4e544d774d7a51744d7a677a4f4330304e544d314c5749324d7a51744d7a557a4d444d774d7a4d7a4f444d30))"
+      "a": "Partograf merupakan alat asuhan persalinan normal yang diajarkan dalam kurikulum resmi; banyak fasilitas mewajibkan penggunaannya sebagai bagian mutu klinis. Status kewajiban formulir spesifik mengikuti pengaturan SPM Kesehatan pada Permenkes 6/2024 serta kebijakan daerah. Rujuk juknis dinas setempat."
     },
     {
       "q": "Berapa kali minimal kontak ANC dan bagaimana pembagiannya?",
-      "a": "Minimal 6 kontak: 1× pada trimester I (0–12 minggu), 2× pada trimester II (>12–24 minggu), dan 3× pada trimester III (>24 minggu–persalinan). Minimal dua kali harus kontak dengan dokter (1× trimester I dan 1× trimester III). ([badankebijakan.kemkes.go.id](https://www.badankebijakan.kemkes.go.id/daftar-frequently-asked-question-seputar-hasil-utama-ski-2023/hasil-utama-ski-2023/))"
+      "a": "Minimal 6 kontak: 1× pada trimester I (0–12 minggu), 2× pada trimester II (>12–24 minggu), dan 3× pada trimester III (>24 minggu–persalinan). Minimal dua kali harus kontak dengan dokter (1× trimester I dan 1× trimester III)."
     },
     {
       "q": "Apa saja isi 10T yang perlu selalu tercatat?",
-      "a": "Secara ringkas: timbang/ukur tinggi badan; tekanan darah; LILA; TFU; presentasi & DJJ janin; laboratorium dasar (mis. Hb, urin protein/glukosa, triple eliminasi sesuai indikasi); skrining status imunisasi tetanus (TT) dan imunisasi bila perlu; tablet tambah darah; konseling/temu wicara; serta tatalaksana kasus. Lihat juga mapping variabel 10T pada dokumen SATUSEHAT ANC. ([repository.kemkes.go.id](https://repository.kemkes.go.id/book/147))"
+      "a": "Secara ringkas: timbang/ukur tinggi badan; tekanan darah; LILA; TFU; presentasi & DJJ janin; laboratorium dasar (mis. Hb, urin protein/glukosa) dan skrining HIV, sifilis, serta hepatitis B pada semua ibu hamil; skrining status imunisasi tetanus (TT) dan imunisasi bila perlu; tablet tambah darah; konseling/temu wicara; serta tatalaksana kasus."
     },
     {
       "q": "Kapan jadwal kunjungan masa nifas KF1–KF4?",
-      "a": "KF1: 6 jam–2 hari; KF2: 3–7 hari; KF3: 8–28 hari; KF4: 29–42 hari setelah melahirkan. Dokumentasikan temuan, edukasi, dan rujukan bila ada tanda bahaya. ([badankebijakan.kemkes.go.id](https://www.badankebijakan.kemkes.go.id/daftar-frequently-asked-question-seputar-hasil-utama-ski-2023/hasil-utama-ski-2023/))"
+      "a": "KF1: 6 jam–2 hari; KF2: 3–7 hari; KF3: 8–28 hari; KF4: 29–42 hari setelah melahirkan. Dokumentasikan temuan, edukasi, dan rujukan bila ada tanda bahaya."
     },
     {
       "q": "Apakah SahAIbat Bidan bisa digunakan tanpa internet?",
-      "a": "Bisa. Produk lapangan SahAIbat (Kader, Bidan, dan produk lapangan lainnya) bekerja penuh offline dan akan tersinkron otomatis ketika sinyal kembali. Untuk RME klinik offline penuh, solusi ini segera hadir; saat ini gunakan DOK untuk kebutuhan RME terintegrasi. "
+      "a": "Bisa. Produk lapangan SahAIbat (Kader, Bidan, dan produk lapangan lainnya) bekerja penuh offline dan akan tersinkron otomatis ketika sinyal kembali. Untuk RME klinik offline penuh, solusi ini segera hadir; saat ini gunakan DOK untuk kebutuhan RME terintegrasi."
     },
     {
       "q": "Bagaimana acuan untuk pemilihan metode KB?",
-      "a": "Gunakan kategori WHO MEC terbaru; catat kondisi medis dan karakteristik pasien untuk menentukan kategori 1–4 sebelum memulai metode. Edisi ke-6 (2025) tersedia sebagai rujukan global. ([who.int](https://www.who.int/publications/i/item/9789240115583))"
+      "a": "Gunakan kategori WHO MEC edisi ke-6 (2025); catat kondisi medis dan karakteristik pasien untuk menentukan kategori 1–4 sebelum memulai metode."
     },
     {
       "q": "Apa yang perlu diperhatikan saat memilih aplikasi bidan offline?",
@@ -173,12 +173,17 @@
   ],
   "sources": [
     {
-      "title": "Permenkes No. 21 Tahun 2021 tentang Penyelenggaraan Pelayanan Kesehatan Masa Sebelum Hamil, Masa Hamil, Persalinan, dan Masa Sesudah Melahirkan, Pelayanan Kontrasepsi, dan Pelayanan Kesehatan Seksual",
-      "publisher": "JDIH Kemenkes",
-      "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2021permenkes021.pdf"
+      "title": "Permenkes No. 2 Tahun 2025 tentang Penyelenggaraan Upaya Kesehatan Reproduksi (mencabut Permenkes 21/2021)",
+      "publisher": "JDIH BPK RI",
+      "url": "https://peraturan.bpk.go.id/Details/314518/permenkes-no-2-tahun-2025"
     },
     {
-      "title": "Hasil Utama SKI 2023 (FAQ ringkas dan definisi indikator)",
+      "title": "Permenkes No. 6 Tahun 2024 tentang Standar Teknis Pemenuhan Standar Pelayanan Minimal Kesehatan",
+      "publisher": "JDIH BPK RI",
+      "url": "https://peraturan.bpk.go.id/Details/288060/permenkes-no-6-tahun-2024"
+    },
+    {
+      "title": "Hasil Utama SKI 2023 (definisi K6 dan pelayanan nifas)",
       "publisher": "BKPK Kemenkes",
       "url": "https://www.badankebijakan.kemkes.go.id/daftar-frequently-asked-question-seputar-hasil-utama-ski-2023/hasil-utama-ski-2023/"
     },
@@ -188,14 +193,9 @@
       "url": "https://repository.kemkes.go.id/book/147"
     },
     {
-      "title": "Buku Kesehatan Ibu dan Anak (KIA) – artikel informasi",
-      "publisher": "Kementerian Kesehatan RI",
-      "url": "https://kemkes.go.id/id/buku-kia-sahabat-tumbuh-kembang-anak"
-    },
-    {
-      "title": "Program P4K – penjelasan publik",
-      "publisher": "Ayosehat Kemenkes",
-      "url": "https://ayosehat.kemkes.go.id/p4k-persalinan-anak"
+      "title": "Buku Kesehatan Ibu dan Anak (KIA) – Edisi 2024 (PDF)",
+      "publisher": "Ditjen Kesehatan Primer dan Komunitas Kemenkes",
+      "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf"
     },
     {
       "title": "SATUSEHAT Platform – Interoperability: Antenatal Care (ANC)",
@@ -203,26 +203,25 @@
       "url": "https://satusehat.kemkes.go.id/platform/docs/id/interoperability/anc/"
     },
     {
-      "title": "Permenkes No. 6 Tahun 2024 tentang Standar Teknis Pemenuhan Standar Pelayanan Minimal Kesehatan",
-      "publisher": "JDIH BPK RI",
-      "url": "https://peraturan.bpk.go.id/Details/288060/permenkes-no-6-tahun-2024"
+      "title": "Permenkes No. 23 Tahun 2022 tentang Penanggulangan HIV, AIDS, dan IMS (ketentuan skrining ibu hamil)",
+      "publisher": "JDIH Kemenkes",
+      "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2022permenkes023.pdf"
     },
     {
       "title": "Medical eligibility criteria for contraceptive use, 6th ed. (2025)",
       "publisher": "World Health Organization",
       "url": "https://www.who.int/publications/i/item/9789240115583"
-    },
-    {
-      "title": "Permenkes No. 2 Tahun 2025 tentang Penyelenggaraan Upaya Kesehatan Reproduksi",
-      "publisher": "JDIH BPK RI",
-      "url": "https://peraturan.bpk.go.id/Details/314518/permenkes-no-2-tahun-2025"
     }
   ],
   "cta": {
     "h": "Ingin menerapkan SahAIbat Bidan?",
     "p": "Isi formulir kemitraan. Tim kami akan menghubungi Anda untuk demo dan penerapan di praktik mandiri bidan, bidan desa atau jejaring Puskesmas Anda.",
     "label": "Isi formulir kemitraan",
-    "href": "/impact#ip-partner"
+    "href": "/#bidan"
   },
-  "related": ["aplikasi-posyandu-digital","integrasi-satusehat","rekam-medis-elektronik"]
+  "related": [
+    "aplikasi-posyandu-digital",
+    "integrasi-satusehat",
+    "rekam-medis-elektronik"
+  ]
 }
