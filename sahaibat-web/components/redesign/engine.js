@@ -53,9 +53,10 @@ export function initRedesign(root, opts){
   // on sahaibatdok.com, so those CTAs leave the site (Measure adds the utm
   // parameters and counts the click); the rest are sections of this page.
   var DOK_URL='https://www.sahaibatdok.com/#coba';
-  var SECTION={kader:'ip-partner',bidan:'bidan',code:'ip-partner',kasih:'kasih',aes:'aesthetics'};
-  // Kader and Code have no self-serve signup; their CTAs open the partnership form.
-  var GO={kader:'impact',code:'impact'};
+  var SECTION={kader:'ip-partner',bidan:'ip-partner',code:'ip-partner',kasih:'kasih',aes:'aesthetics'};
+  // Kader, Bidan and Code have no self-serve signup; their CTAs open the
+  // partnership form, which asks which product the enquiry is about.
+  var GO={kader:'impact',bidan:'impact',code:'impact'};
   function ctaHref(th){return {dok:DOK_URL,comp:'https://chromewebstore.google.com/detail/sahaibat-dok-companion-%E2%80%93/ipcfmeffihchgoajigaiipkcdmhpeada',kons:'https://konsensus.id'}[th]||'#'+(SECTION[th]||'experience')}
   function ctaAttrs(th){return 'href="'+ctaHref(th)+'"'+(ctaHref(th).indexOf('http')===0?' target="_blank" rel="noopener"':'')+(GO[th]?' data-go="'+GO[th]+'"':'')}
   var role='solo';
@@ -179,7 +180,7 @@ export function initRedesign(root, opts){
       [E2('One record, K1 to postpartum','Satu catatan, K1 hingga nifas'),E2('The whole pregnancy in one place. Nothing re-written.','Seluruh kehamilan di satu tempat. Tanpa menulis ulang.'),function(){return dmc('<b>Ibu Wulan, 27</b>'+FIC(),rows([['G1',E2('First pregnancy · 28 weeks','Kehamilan pertama · 28 minggu'),0,1],['K3',E2('Last visit 4 weeks ago','Kunjungan terakhir 4 minggu lalu')]]))}],
       [E2('Know exactly what is due','Tahu persis apa yang perlu'),E2('The timeline shows where she is and which ANC visit is next.','Garis waktu menunjukkan posisinya dan kunjungan ANC berikutnya.'),function(){return dmc('<b>K1 → K6</b>','<div class="dm-dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div><small style="color:#6B7D79">'+t(E2('K4 · third trimester','K4 · trimester 3'))+'</small>')}],
       [E2('Nothing missed, risk flagged','Tak ada yang terlewat, risiko ditandai'),E2('Open items are flagged before she leaves the room.','Hal yang belum lengkap ditandai sebelum ia meninggalkan ruangan.'),function(){return dmc('<b>K4</b>',rows([['✓',E2('Blood pressure','Tekanan darah'),[E2('Done','Selesai'),'ok']],['✓',E2('Fetal heart rate','Denyut jantung janin'),[E2('Done','Selesai'),'ok']],['○',E2('Birth plan discussed','Rencana persalinan'),[E2('Open','Belum')],1]]))}]],
-      lock:{items:[E2('Home visits and referrals','Kunjungan rumah dan rujukan'),E2('Full maternal history','Riwayat lengkap ibu'),E2('Postpartum tracking','Pemantauan nifas')],cta:E2('Request Bidan access','Minta akses Bidan'),href:'#bidan'}},
+      lock:{items:[E2('Home visits and referrals','Kunjungan rumah dan rujukan'),E2('Full maternal history','Riwayat lengkap ibu'),E2('Postpartum tracking','Pemantauan nifas')],cta:E2('Request Bidan access','Minta akses Bidan'),href:'#ip-partner',go:'impact'}},
     dok:{steps:[
       [E2('Patient arrives, history ready','Pasien datang, riwayat siap'),E2('History and medication are open before you say hello.','Riwayat dan obat sudah terbuka sebelum Anda menyapa.'),function(){return dmc('<b>Bpk. Hendra S. · 41</b>'+FIC(),rows([['Rx',E2('Amlodipine 5 mg daily','Amlodipin 5 mg 1×1')],['BP',E2('128/82 · today','128/82 · hari ini'),0,1]]))}],
       [E2('You talk, the SOAP writes itself','Anda bicara, SOAP tersusun sendiri'),E2('Each line traceable to what was said, with clinical advice beside it.','Setiap baris dapat ditelusuri ke percakapan, dengan saran klinis di sampingnya.'),function(){return dmc('<b>SOAP</b>',rows([['S',E2('Cough 4 days, fever since yesterday','Batuk 4 hari, demam sejak kemarin'),[E2('Draft','Draf'),'d'],1],['O',E2('T 37.9 °C · BP 128/82','Suhu 37,9 °C · TD 128/82'),[E2('Draft','Draf'),'d']]]))}],
@@ -239,7 +240,7 @@ export function initRedesign(root, opts){
 
   // ---------- live sandbox (planned) ----------
   // ---------- live mini experiences: open straight into the tool ----------
-  var SBX={kader:[E2('Discuss a Posyandu programme','Diskusikan program Posyandu'),'#ip-partner','impact'],bidan:[E2('Request Bidan access','Minta akses Bidan'),'#bidan'],dok:[E2('Start free · live in 24 hours','Mulai gratis · aktif dalam 24 jam'),DOK_URL],code:[E2('Request a hospital demo','Minta demo rumah sakit'),'#ip-partner','impact'],kasih:[E2('Discover Kasih','Kenali Kasih'),'#kasih']};
+  var SBX={kader:[E2('Discuss a Posyandu programme','Diskusikan program Posyandu'),'#ip-partner','impact'],bidan:[E2('Request Bidan access','Minta akses Bidan'),'#ip-partner','impact'],dok:[E2('Start free · live in 24 hours','Mulai gratis · aktif dalam 24 jam'),DOK_URL],code:[E2('Request a hospital demo','Minta demo rumah sakit'),'#ip-partner','impact'],kasih:[E2('Discover Kasih','Kenali Kasih'),'#kasih']};
   var sbxCur=null;
   function sbxCtaText(){if(sbxCur)document.getElementById('sbxCta').textContent=t(SBX[sbxCur][0])+' →'}
   function openSbx(k){var c=SBX[k];if(!c)return;sbxCur=k;var b=document.getElementById('sbx');b.hidden=false;b.className='sbx p-'+k;
