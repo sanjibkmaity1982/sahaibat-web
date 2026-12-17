@@ -49,6 +49,13 @@ export function initRedesign(root, opts){
     {k:'family',l:{en:'Patient or family',id:'Pasien atau keluarga'},p:'Kasih',th:'kasih',h:{en:'Care that continues beyond the consultation.',id:'Perawatan yang berlanjut setelah konsultasi.'},b:{en:'Make everyday follow-up and understandable health information easier to navigate.',id:'Tindak lanjut harian dan informasi kesehatan yang mudah dipahami.'},c:[{en:'Discover Kasih',id:'Kenali Kasih'},{en:'Ask if your provider offers it',id:'Tanyakan ke penyedia layanan Anda'}],e:{en:'Product discovery',id:'Kenali produk'}},
     {k:'aes',l:{en:'Aesthetic clinic',id:'Klinik estetika'},p:'Aesthetics',th:'aes',soon:1,h:{en:'Personalised aesthetic care, thoughtfully reimagined.',id:'Perawatan estetika personal, dirancang ulang dengan cermat.'},b:{en:'An upcoming SahAIbat experience exploring consultations, care journeys and aftercare in aesthetics.',id:'Pengalaman SahAIbat yang akan datang untuk konsultasi, perjalanan perawatan dan perawatan lanjutan di bidang estetika.'},c:[{en:'Register your interest',id:'Daftarkan minat Anda'},{en:'Preview the concept',id:'Lihat konsepnya'}],e:{en:'Waitlist',id:'Daftar tunggu'}}];
   var MINI={comp:'M10 50 q8 -26 16 0 t16 0 C80 50 110 22 160 22 H600',kons:'M10 60 C150 60 200 20 320 20 S520 40 600 30',dok:'M10 50 q8 -26 16 0 t16 0 t16 0 q8 -34 16 0 t16 0 C120 50 150 22 200 22 H600',kader:'M10 62 C120 50 220 36 320 28 S500 14 600 10',bidan:'M10 40 H520',code:'M10 14 C120 14 150 40 260 40 M10 66 C120 66 150 40 260 40 H600',kasih:'M10 50 C80 50 100 16 170 16 S270 50 340 50 S440 16 510 16 S590 40 600 40',aes:'M10 52 C160 52 200 26 320 26 S500 52 600 40'};
+  // Where a product's primary call to action goes. Signing up for DOK happens
+  // on sahaibatdok.com, so those CTAs leave the site (Measure adds the utm
+  // parameters and counts the click); the rest are sections of this page.
+  var DOK_URL='https://www.sahaibatdok.com/#coba';
+  var SECTION={kader:'solutions',bidan:'bidan',code:'code',kasih:'kasih',aes:'aesthetics'};
+  function ctaHref(th){return {dok:DOK_URL,comp:'https://chromewebstore.google.com/detail/sahaibat-dok-companion-%E2%80%93/ipcfmeffihchgoajigaiipkcdmhpeada',kons:'https://konsensus.id'}[th]||'#'+(SECTION[th]||'experience')}
+  function ctaAttrs(th){return 'href="'+ctaHref(th)+'"'+(ctaHref(th).indexOf('http')===0?' target="_blank" rel="noopener"':'')}
   var role='solo';
   function renderRoles(focus){var list=document.getElementById('rfList');list.innerHTML='';
     ROLES.forEach(function(r,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-checked',r.k===role);b.tabIndex=r.k===role?0:-1;b.textContent=t(r.l);
@@ -57,7 +64,7 @@ export function initRedesign(root, opts){
       list.appendChild(b)});
     if(focus)list.querySelector('[aria-checked="true"]').focus();
     var r=ROLES.filter(function(x){return x.k===role})[0];var stroke=r.soon?'#DC937F" stroke-dasharray="6 7':'#12705A';
-    document.getElementById('rfOut').innerHTML='<div class="fade" style="display:flex;flex-direction:column;gap:14px;height:100%"><span class="prod">'+LK(r.th)+(r.soon?' <span class="soon-dot p-aes" style="--c:var(--pcd)">'+t({en:'Coming soon',id:'Segera hadir'})+'</span>':'')+'</span><h3>'+t(r.h)+'</h3><p>'+t(r.b)+'</p><svg viewBox="0 0 610 76" preserveAspectRatio="none" aria-hidden="true"><path d="'+MINI[r.th]+'" fill="none" stroke="'+stroke+'" stroke-width="2.5" stroke-linecap="round"/></svg><div class="btns"><a class="b1" href="'+({comp:'https://chromewebstore.google.com/detail/sahaibat-dok-companion-%E2%80%93/ipcfmeffihchgoajigaiipkcdmhpeada',kons:'https://konsensus.id'}[r.th]||'#'+({dok:'dok'}[r.th]||'experience'))+'"'+((r.th==='comp'||r.th==='kons')?' target="_blank" rel="noopener"':'')+'>'+t(r.c[0])+'</a><a class="b2" href="#experience">'+t(r.c[1])+'</a></div></div>';}
+    document.getElementById('rfOut').innerHTML='<div class="fade" style="display:flex;flex-direction:column;gap:14px;height:100%"><span class="prod">'+LK(r.th)+(r.soon?' <span class="soon-dot p-aes" style="--c:var(--pcd)">'+t({en:'Coming soon',id:'Segera hadir'})+'</span>':'')+'</span><h3>'+t(r.h)+'</h3><p>'+t(r.b)+'</p><svg viewBox="0 0 610 76" preserveAspectRatio="none" aria-hidden="true"><path d="'+MINI[r.th]+'" fill="none" stroke="'+stroke+'" stroke-width="2.5" stroke-linecap="round"/></svg><div class="btns"><a class="b1" '+ctaAttrs(r.th)+'>'+t(r.c[0])+'</a><a class="b2" href="#experience">'+t(r.c[1])+'</a></div></div>';}
   document.querySelectorAll('.roles-strip a').forEach(function(a){a.addEventListener('click',function(){role=a.dataset.role;renderRoles()})});
 
   // 04 kader visits
@@ -132,7 +139,7 @@ export function initRedesign(root, opts){
   // 12 closing selector
   var cs='solo';
   function renderClose(){var s=document.getElementById('closeSel');s.innerHTML=ROLES.map(function(r){return '<option value="'+r.k+'"'+(r.k===cs?' selected':'')+'>'+t(r.l)+'</option>'}).join('');
-    var r=ROLES.filter(function(x){return x.k===cs})[0];document.getElementById('closeOut').innerHTML='<div class="ch-brand">'+LK(r.th,1)+'<span class="k">'+t(r.e)+'</span></div><p>'+t(r.b)+'</p><div class="btns"><a class="b1" href="#">'+t(r.c[0])+'</a></div>'}
+    var r=ROLES.filter(function(x){return x.k===cs})[0];document.getElementById('closeOut').innerHTML='<div class="ch-brand">'+LK(r.th,1)+'<span class="k">'+t(r.e)+'</span></div><p>'+t(r.b)+'</p><div class="btns"><a class="b1" '+ctaAttrs(r.th)+'>'+t(r.c[0])+'</a></div>'}
   document.getElementById('closeSel').addEventListener('change',function(e){cs=e.target.value;renderClose()});
 
   function renderAll(){calc();['kader','bidan','dok','code','kasih'].forEach(function(p){if(!document.getElementById(p+'Live').hidden)flows.rerender(p)});sbxCtaText();renderPlayer();renderVig();renderRoles();renderVisits();renderTL();renderFlow();renderEv();renderXZ();renderPil();renderClose();}
@@ -171,7 +178,7 @@ export function initRedesign(root, opts){
       [E2('Patient arrives, history ready','Pasien datang, riwayat siap'),E2('History and medication are open before you say hello.','Riwayat dan obat sudah terbuka sebelum Anda menyapa.'),function(){return dmc('<b>Bpk. Hendra S. · 41</b>'+FIC(),rows([['Rx',E2('Amlodipine 5 mg daily','Amlodipin 5 mg 1×1')],['BP',E2('128/82 · today','128/82 · hari ini'),0,1]]))}],
       [E2('You talk, the SOAP writes itself','Anda bicara, SOAP tersusun sendiri'),E2('Each line traceable to what was said, with clinical advice beside it.','Setiap baris dapat ditelusuri ke percakapan, dengan saran klinis di sampingnya.'),function(){return dmc('<b>SOAP</b>',rows([['S',E2('Cough 4 days, fever since yesterday','Batuk 4 hari, demam sejak kemarin'),[E2('Draft','Draf'),'d'],1],['O',E2('T 37.9 °C · BP 128/82','Suhu 37,9 °C · TD 128/82'),[E2('Draft','Draf'),'d']]]))}],
       [E2('One signature, everything done','Satu tanda tangan, semua beres'),E2('Record, BPJS check and SATUSEHAT in one step. Nothing is saved without you.','Rekam medis, cek BPJS dan SATUSEHAT dalam satu langkah. Tidak ada yang tersimpan tanpa Anda.'),function(){return dmc('<b>SOAP</b>',rows([['S',E2('Cough 4 days, fever since yesterday','Batuk 4 hari, demam sejak kemarin'),[E2('Accepted','Diterima'),'ok'],1],['O',E2('T 37.9 °C · BP 128/82','Suhu 37,9 °C · TD 128/82'),[E2('Accepted','Diterima'),'ok'],1]]))}]],
-      lock:{items:[E2('Assessment, plan and prescriptions','Diagnosis, rencana dan resep'),E2('Registration, queue, pharmacy and cashier','Pendaftaran, antrean, apotek dan kasir'),E2('Clinic reports','Laporan klinik'),E2('Unlimited Konsensus.id','Konsensus.id tanpa batas')],cta:E2('Start your 30-day trial','Mulai uji coba gratis 30 hari'),href:'#dok'}},
+      lock:{items:[E2('Assessment, plan and prescriptions','Diagnosis, rencana dan resep'),E2('Registration, queue, pharmacy and cashier','Pendaftaran, antrean, apotek dan kasir'),E2('Clinic reports','Laporan klinik'),E2('Unlimited Konsensus.id','Konsensus.id tanpa batas')],cta:E2('Start your 30-day trial','Mulai uji coba gratis 30 hari'),href:DOK_URL}},
     comp:{steps:[
       [E2('Keep your EMR','Tetap pakai RME Anda'),E2('Companion opens beside it in Chrome. No migration needed to start.','Companion terbuka di sampingnya di Chrome. Tanpa migrasi untuk memulai.'),function(){return dmc('<b>'+t(E2('Clinic EMR','RME klinik'))+'</b>',rows([['1',E2('Complaint','Keluhan'),[E2('Empty','Kosong')]],['2',E2('Examination','Pemeriksaan'),[E2('Empty','Kosong')]]]))}],
       [E2('DOK Intelligence drafts while you talk','DOK Intelligence menyusun saat Anda berbicara'),E2('The note is ready when the consultation ends.','Catatan siap saat konsultasi selesai.'),function(){return dmc('<b>DOK Companion</b>',rows([['S',E2('Cough 4 days, fever since yesterday','Batuk 4 hari, demam sejak kemarin'),[E2('Draft','Draf'),'d'],1],['O',E2('T 37.9 °C · BP 128/82','Suhu 37,9 °C · TD 128/82'),[E2('Draft','Draf'),'d']]]))}],
@@ -226,11 +233,11 @@ export function initRedesign(root, opts){
 
   // ---------- live sandbox (planned) ----------
   // ---------- live mini experiences: open straight into the tool ----------
-  var SBX={kader:[E2('Discuss a Posyandu programme','Diskusikan program Posyandu'),'#impact'],bidan:[E2('Request Bidan access','Minta akses Bidan'),'#bidan'],dok:[E2('Start free · live in 24 hours','Mulai gratis · aktif dalam 24 jam'),'#dok'],code:[E2('Request a hospital demo','Minta demo rumah sakit'),'#code'],kasih:[E2('Discover Kasih','Kenali Kasih'),'#kasih']};
+  var SBX={kader:[E2('Discuss a Posyandu programme','Diskusikan program Posyandu'),'#impact'],bidan:[E2('Request Bidan access','Minta akses Bidan'),'#bidan'],dok:[E2('Start free · live in 24 hours','Mulai gratis · aktif dalam 24 jam'),DOK_URL],code:[E2('Request a hospital demo','Minta demo rumah sakit'),'#code'],kasih:[E2('Discover Kasih','Kenali Kasih'),'#kasih']};
   var sbxCur=null;
   function sbxCtaText(){if(sbxCur)document.getElementById('sbxCta').textContent=t(SBX[sbxCur][0])+' →'}
   function openSbx(k){var c=SBX[k];if(!c)return;sbxCur=k;var b=document.getElementById('sbx');b.hidden=false;b.className='sbx p-'+k;
-    document.getElementById('sbxName').innerHTML=LK(k,1);var cta=document.getElementById('sbxCta');cta.href=c[1];sbxCtaText();
+    document.getElementById('sbxName').innerHTML=LK(k,1);var cta=document.getElementById('sbxCta');cta.href=c[1];if(c[1].indexOf('http')===0){cta.target='_blank';cta.rel='noopener'}else{cta.removeAttribute('target');cta.removeAttribute('rel')}sbxCtaText();
     ['kader','bidan','dok','code','kasih'].forEach(function(x){document.getElementById(x+'Live').hidden=x!==k});
     flows.open(k);if(opts.onGate)opts.onGate();
     // recalculate scroll animations first; a refresh after scrolling cancels the scroll
@@ -379,7 +386,20 @@ export function initRedesign(root, opts){
   document.querySelectorAll('[data-mo]').forEach(function(b){b.addEventListener('click',function(){motion=b.dataset.mo==='1';document.querySelectorAll('[data-mo]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});build();})});
   renderAll();
   build();
-  __on(window,'load',function(){if(window.ScrollTrigger)ScrollTrigger.refresh()});
+  // Refreshing ScrollTrigger re-measures the pinned scenes, which cancels the
+  // jump the browser made for a #hash in the URL (arriving at /#solutions left
+  // you at the top of the page). Scroll to the target again afterwards.
+  function gotoHash(){var h=location.hash;if(h.length<2)return;var el=null;
+    try{el=document.querySelector(h)}catch(_){}
+    if(!el||!el.offsetParent)return;
+    el.scrollIntoView({behavior:'auto',block:'start'});}
+  function restoreHash(){if(window.ScrollTrigger)ScrollTrigger.refresh();
+    requestAnimationFrame(function(){requestAnimationFrame(gotoHash)});
+    setTimeout(gotoHash,350);}
+  // The page is hydrated after 'load' has already fired on a fast connection,
+  // so the listener alone would never run.
+  __on(window,'load',restoreHash);
+  if(document.readyState==='complete')setTimeout(restoreHash,0);
   if(opts.view==='impact')show('impact',null,true);
   if(opts.onReady)opts.onReady({show:show,setLang:setLang,openGate:function(){if(opts.onGate)opts.onGate()}});
 

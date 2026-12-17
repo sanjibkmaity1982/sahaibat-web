@@ -6,7 +6,7 @@ import { useI18n } from "@/components/sahaibat/LanguageProvider";
 import { C } from "@/lib/sahaibat/theme";
 
 const LINKS: Array<{ href: string; en: string; id: string }> = [
-  { href: "/#network", en: "How it works", id: "Cara kerja" },
+  { href: "/#solutions", en: "How it works", id: "Cara kerja" },
   { href: "/technology", en: "Technology", id: "Teknologi" },
   { href: "/enterprise", en: "Enterprise", id: "Enterprise" },
   { href: "/partner", en: "Partner", id: "Mitra" },
