@@ -66,7 +66,7 @@ export function createFlows(ctx) {
     kader: { go: E2('Save and send to the Puskesmas', 'Simpan & kirim ke Puskesmas'), done: E2('Recorded in the Posyandu report · Puskesmas notified', 'Tercatat di laporan Posyandu · Puskesmas diberi tahu'),
       next: E2('Discuss a Posyandu programme', 'Diskusikan program Posyandu'), href: '#ip-partner', go: 'impact' },
     bidan: { go: E2('Save to the digital KIA book and send to SATUSEHAT', 'Simpan ke Buku KIA digital & kirim ke SATUSEHAT'), done: E2('Saved · next-visit reminder scheduled', 'Tersimpan · pengingat kunjungan berikutnya dijadwalkan'),
-      next: E2('Request Bidan access', 'Minta akses Bidan'), href: '#bidan' },
+      next: E2('Request Bidan access', 'Minta akses Bidan'), href: '#ip-partner', go: 'impact' },
     dok: { go: E2('Sign and send to SATUSEHAT', 'Tanda tangani & kirim ke SATUSEHAT'), done: E2('Sent to SATUSEHAT', 'Terkirim ke SATUSEHAT'),
       next: E2('Start free with DOK · live in 24 hours', 'Mulai gratis dengan DOK · aktif dalam 24 jam'), href: 'https://www.sahaibatdok.com/#coba' },
     code: { go: E2('Send queries to the doctor and export to e-Klaim', 'Kirim query ke DPJP & ekspor ke e-Klaim'), done: E2('Queries sent · claim file prepared for e-Klaim', 'Query terkirim · berkas klaim disiapkan untuk e-Klaim'),
