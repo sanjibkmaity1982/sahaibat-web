@@ -53,9 +53,11 @@ export function initRedesign(root, opts){
   // on sahaibatdok.com, so those CTAs leave the site (Measure adds the utm
   // parameters and counts the click); the rest are sections of this page.
   var DOK_URL='https://www.sahaibatdok.com/#coba';
-  var SECTION={kader:'solutions',bidan:'bidan',code:'code',kasih:'kasih',aes:'aesthetics'};
+  var SECTION={kader:'ip-partner',bidan:'bidan',code:'ip-partner',kasih:'kasih',aes:'aesthetics'};
+  // Kader and Code have no self-serve signup; their CTAs open the partnership form.
+  var GO={kader:'impact',code:'impact'};
   function ctaHref(th){return {dok:DOK_URL,comp:'https://chromewebstore.google.com/detail/sahaibat-dok-companion-%E2%80%93/ipcfmeffihchgoajigaiipkcdmhpeada',kons:'https://konsensus.id'}[th]||'#'+(SECTION[th]||'experience')}
-  function ctaAttrs(th){return 'href="'+ctaHref(th)+'"'+(ctaHref(th).indexOf('http')===0?' target="_blank" rel="noopener"':'')}
+  function ctaAttrs(th){return 'href="'+ctaHref(th)+'"'+(ctaHref(th).indexOf('http')===0?' target="_blank" rel="noopener"':'')+(GO[th]?' data-go="'+GO[th]+'"':'')}
   var role='solo';
   function renderRoles(focus){var list=document.getElementById('rfList');list.innerHTML='';
     ROLES.forEach(function(r,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-checked',r.k===role);b.tabIndex=r.k===role?0:-1;b.textContent=t(r.l);
@@ -151,7 +153,11 @@ export function initRedesign(root, opts){
     document.querySelectorAll('.review [data-v]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===v)});
     build();var el=anchor&&document.querySelector(anchor);window.scrollTo({top:el?el.getBoundingClientRect().top+scrollY-76:0,behavior:'instant'});}
   document.querySelectorAll('.review [data-v]').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.v)})});
-  __on(document,'click',function(e){var a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();var h=a.getAttribute('href');show(a.dataset.go,a.dataset.go==='home'&&h&&h!=='#top'?h:null);});
+  // The anchor belongs to whichever view is being opened, not just the home view.
+  // Without it "Discuss a partnership" opened /impact at the top of the page,
+  // 3,300px above the partnership form it names.
+  __on(document,'click',function(e){var a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();
+    var h=a.getAttribute('href');show(a.dataset.go,h&&h!=='#top'?h:null);});
   var fil={p:'all',t:'all'};
   document.querySelectorAll('#stFilters .grp').forEach(function(g){g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){fil[g.dataset.f]=b.dataset.v;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});var n=0;document.querySelectorAll('#ipGrid .st-card').forEach(function(c){var ok=(fil.p==='all'||c.dataset.p===fil.p)&&(fil.t==='all'||c.dataset.t===fil.t);c.hidden=!ok;if(ok)n++});document.getElementById('stEmpty').hidden=n>0;})})});
   var csLinks=[].slice.call(document.querySelectorAll('#csNav a'));
@@ -168,7 +174,7 @@ export function initRedesign(root, opts){
       [E2('Today’s Posyandu, ready','Posyandu hari ini, siap'),E2('Who is due is already listed. No register to copy.','Anak yang dijadwalkan sudah tercantum. Tanpa menyalin buku register.'),function(){return dmc('<b>Posyandu Melati</b>'+FIC(),rows([['P',E2('Putri A. · 18 months','Putri A. · 18 bulan'),[E2('Due today','Jadwal hari ini')],1],['L',E2('Bima S. · 9 months','Bima S. · 9 bulan'),[E2('Due today','Jadwal hari ini')]]]))}],
       [E2('Measure once, see the trend','Ukur sekali, tren langsung terlihat'),E2('Recorded at the visit; growth across months appears instantly.','Dicatat saat kunjungan; pertumbuhan antar bulan langsung tampak.'),function(){return dmc('<b>Putri A.</b>'+FIC(),rows([['Mei',E2('8,9 kg · 76,0 cm','8,9 kg · 76,0 cm')],['Jun',E2('9,1 kg · 77,2 cm','9,1 kg · 77,2 cm')],['Jul',E2('9,1 kg · 78,1 cm','9,1 kg · 78,1 cm')],['Agu',E2('9,0 kg · 78,9 cm','9,0 kg · 78,9 cm'),0,1]]))}],
       [E2('Follow-up decided in 30 seconds','Tindak lanjut dalam 30 detik'),E2('No weight gain across three visits: a home visit is planned and the referral is ready.','Berat badan tidak naik dalam tiga kunjungan: kunjungan rumah dijadwalkan dan rujukan siap.'),function(){return dmc('<b>'+t(E2('Follow-up list','Daftar tindak lanjut'))+'</b>',rows([['P',E2('Putri A. · home visit','Putri A. · kunjungan rumah'),[E2('Planned','Dijadwalkan'),'w'],1]]))}]],
-      lock:{items:[E2('Visit registration for the whole Posyandu','Registrasi kunjungan untuk seluruh Posyandu'),E2('Follow-up workflows across the village','Alur tindak lanjut di seluruh desa'),E2('Monthly reporting','Laporan bulanan')],cta:E2('Discuss a community programme','Ceritakan Kebutuhan Komunitas Anda'),href:'#solutions'}},
+      lock:{items:[E2('Visit registration for the whole Posyandu','Registrasi kunjungan untuk seluruh Posyandu'),E2('Follow-up workflows across the village','Alur tindak lanjut di seluruh desa'),E2('Monthly reporting','Laporan bulanan')],cta:E2('Discuss a community programme','Ceritakan Kebutuhan Komunitas Anda'),href:'#ip-partner',go:'impact'}},
     bidan:{steps:[
       [E2('One record, K1 to postpartum','Satu catatan, K1 hingga nifas'),E2('The whole pregnancy in one place. Nothing re-written.','Seluruh kehamilan di satu tempat. Tanpa menulis ulang.'),function(){return dmc('<b>Ibu Wulan, 27</b>'+FIC(),rows([['G1',E2('First pregnancy · 28 weeks','Kehamilan pertama · 28 minggu'),0,1],['K3',E2('Last visit 4 weeks ago','Kunjungan terakhir 4 minggu lalu')]]))}],
       [E2('Know exactly what is due','Tahu persis apa yang perlu'),E2('The timeline shows where she is and which ANC visit is next.','Garis waktu menunjukkan posisinya dan kunjungan ANC berikutnya.'),function(){return dmc('<b>K1 → K6</b>','<div class="dm-dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div><small style="color:#6B7D79">'+t(E2('K4 · third trimester','K4 · trimester 3'))+'</small>')}],
@@ -188,7 +194,7 @@ export function initRedesign(root, opts){
       [E2('Open a case','Buka kasus'),E2('An inpatient discharge summary.','Resume medis rawat inap.'),function(){return dmc('<b>DEMO-IP-118</b>'+FIC(),'<p style="margin:0;line-height:1.6">'+t(E2('Admitted with fever and productive cough. Chest X-ray: right lower lobe consolidation. Treated with IV antibiotics.','Masuk dengan demam dan batuk berdahak. Rontgen dada: konsolidasi lobus kanan bawah. Diberi antibiotik IV.'))+'</p>')}],
       [E2('Evidence found in seconds','Bukti ditemukan dalam hitungan detik'),E2('What matters for the claim stands out in the record.','Yang penting untuk klaim langsung terlihat di rekam medis.'),function(){return dmc('<b>DEMO-IP-118</b>','<p style="margin:0;line-height:1.6">'+t(E2('Admitted with fever and productive cough. Chest X-ray: <mark>right lower lobe consolidation</mark>. Treated with <mark>IV antibiotics</mark>.','Masuk dengan demam dan batuk berdahak. Rontgen dada: <mark>konsolidasi lobus kanan bawah</mark>. Diberi <mark>antibiotik IV</mark>.'))+'</p>')}],
       [E2('Claim-ready and defensible','Siap klaim dan dapat dipertanggungjawabkan'),E2('Every code with its source. The coder decides.','Setiap kode beserta sumbernya. Koder yang memutuskan.'),function(){return dmc('<b>'+t(E2('Suggestion','Saran'))+'</b>',rows([['J18.9',E2('Pneumonia, unspecified organism','Pneumonia, organisme tidak spesifik'),[E2('For review','Ditinjau'),'d'],1]]))}]],
-      lock:{items:[E2('Discrepancy review across the record','Telaah ketidaksesuaian di seluruh rekam medis'),E2('Coder decisions with reasons, fully traceable','Keputusan koder beserta alasannya, dapat ditelusuri'),E2('Claim preparation support','Dukungan persiapan klaim')],cta:E2('Request a hospital demo','Minta demo rumah sakit'),href:'#code'}},
+      lock:{items:[E2('Discrepancy review across the record','Telaah ketidaksesuaian di seluruh rekam medis'),E2('Coder decisions with reasons, fully traceable','Keputusan koder beserta alasannya, dapat ditelusuri'),E2('Claim preparation support','Dukungan persiapan klaim')],cta:E2('Request a hospital demo','Minta demo rumah sakit'),href:'#ip-partner',go:'impact'}},
     kasih:{steps:[
       [E2('Choose a family','Pilih keluarga'),E2('A family after a clinic visit.','Keluarga setelah kunjungan klinik.'),function(){return dmc('',  '<div class="dm-pick"><span class="on">'+t(E2('Grandmother recovering from a chest cold','Nenek pulih dari batuk pilek'))+'</span><span>'+t(E2('Child with a fever','Anak demam'))+'</span></div>')}],
       [E2('The plan, in plain words','Rencana, dalam bahasa sederhana'),E2('The doctor’s instructions become steps the family understands.','Instruksi dokter menjadi langkah yang dipahami keluarga.'),function(){return dmc('<b>'+t(E2('Care plan','Rencana perawatan'))+'</b>',rows([['1',E2('Rest and drink plenty of water','Istirahat dan perbanyak minum')],['2',E2('Medicine as written on the label','Obat sesuai petunjuk label'),0,1]]))}],
@@ -213,7 +219,7 @@ export function initRedesign(root, opts){
     var st=document.getElementById('xzpStage');
     st.innerHTML='<div class="fade" style="display:flex;flex-direction:column;gap:14px"><h4>'+t(d.steps[ci][0])+'</h4><p style="color:var(--on-teal-2)">'+t(d.steps[ci][1])+'</p>'+d.steps[ci][2]()+'</div>';
     document.getElementById('xzpBack').disabled=ci===0;var nx=document.getElementById('xzpNext'),last=ci===n-1;
-    if(last){var ext=d.lock.href.indexOf('http')===0;nx.outerHTML='<a class="pri" id="xzpNext" href="'+d.lock.href+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+t(d.lock.cta)+(ext?' ↗':' →')+'</a>'}
+    if(last){var ext=d.lock.href.indexOf('http')===0;nx.outerHTML='<a class="pri" id="xzpNext" href="'+d.lock.href+'"'+(ext?' target="_blank" rel="noopener"':'')+(d.lock.go?' data-go="'+d.lock.go+'"':'')+'>'+t(d.lock.cta)+(ext?' ↗':' →')+'</a>'}
     else{if(nx.tagName==='A')nx.outerHTML='<button type="button" class="pri" id="xzpNext"></button>';document.getElementById('xzpNext').textContent=t(E2('Next','Lanjut'))}
     document.getElementById('xzpCount').textContent=(ci+1)+' / '+n;
     document.querySelectorAll('#xz a').forEach(function(a){a.classList.toggle('sel',a.dataset.demo===cur)});}
@@ -233,11 +239,11 @@ export function initRedesign(root, opts){
 
   // ---------- live sandbox (planned) ----------
   // ---------- live mini experiences: open straight into the tool ----------
-  var SBX={kader:[E2('Discuss a Posyandu programme','Diskusikan program Posyandu'),'#impact'],bidan:[E2('Request Bidan access','Minta akses Bidan'),'#bidan'],dok:[E2('Start free · live in 24 hours','Mulai gratis · aktif dalam 24 jam'),DOK_URL],code:[E2('Request a hospital demo','Minta demo rumah sakit'),'#code'],kasih:[E2('Discover Kasih','Kenali Kasih'),'#kasih']};
+  var SBX={kader:[E2('Discuss a Posyandu programme','Diskusikan program Posyandu'),'#ip-partner','impact'],bidan:[E2('Request Bidan access','Minta akses Bidan'),'#bidan'],dok:[E2('Start free · live in 24 hours','Mulai gratis · aktif dalam 24 jam'),DOK_URL],code:[E2('Request a hospital demo','Minta demo rumah sakit'),'#ip-partner','impact'],kasih:[E2('Discover Kasih','Kenali Kasih'),'#kasih']};
   var sbxCur=null;
   function sbxCtaText(){if(sbxCur)document.getElementById('sbxCta').textContent=t(SBX[sbxCur][0])+' →'}
   function openSbx(k){var c=SBX[k];if(!c)return;sbxCur=k;var b=document.getElementById('sbx');b.hidden=false;b.className='sbx p-'+k;
-    document.getElementById('sbxName').innerHTML=LK(k,1);var cta=document.getElementById('sbxCta');cta.href=c[1];if(c[1].indexOf('http')===0){cta.target='_blank';cta.rel='noopener'}else{cta.removeAttribute('target');cta.removeAttribute('rel')}sbxCtaText();
+    document.getElementById('sbxName').innerHTML=LK(k,1);var cta=document.getElementById('sbxCta');cta.href=c[1];if(c[1].indexOf('http')===0){cta.target='_blank';cta.rel='noopener'}else{cta.removeAttribute('target');cta.removeAttribute('rel')}if(c[2])cta.dataset.go=c[2];else delete cta.dataset.go;sbxCtaText();
     ['kader','bidan','dok','code','kasih'].forEach(function(x){document.getElementById(x+'Live').hidden=x!==k});
     flows.open(k);if(opts.onGate)opts.onGate();
     // recalculate scroll animations first; a refresh after scrolling cancels the scroll
